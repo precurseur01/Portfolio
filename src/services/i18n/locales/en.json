@@ -37,36 +37,48 @@
     "completedProjects": "Completed Projects",
     "description": " Explore a selection of projects that demonstrate my ability to deliver high-quality technical solutions",
     "socialMediaApp": {
-      "title": "Social Media App",
-      "description": "Social media application with instant messaging and media sharing."
+      "title": "Fanbusy — Creator social platform",
+      "description": "Complete creator/fan platform: profiles, feed, real-time messaging, content monetization.",
+      "role": "Design + full-stack development",
+      "result": "Live in production"
     },
     "landingPageDating": {
-      "title": "Landing Page - Dating App",
-      "description": "A modern and engaging landing page for a dating application."
+      "title": "Valentine — Dating app landing",
+      "description": "Modern emotional landing page for a dating app, conversion-optimized and mobile-first.",
+      "role": "UI design + integration",
+      "result": "Shipped in 2 weeks"
     },
     "chatSystem": {
-      "title": "Creator–Fan Chat System",
-      "description": "Private messaging with media sharing. The chat can be free or paid, with monetized content sending."
+      "title": "Creator–fan chat system",
+      "description": "Private messaging with media sharing, free or paid chat, real-time monetized content.",
+      "role": "Real-time development (WebSocket)",
+      "result": "Latency < 100ms"
     },
     "portfolio": {
-      "title": "My Personal Portfolio",
-      "description": "Responsive portfolio site showcasing my projects, skills, and contact. Clean and responsive interface."
+      "title": "Personal portfolio",
+      "description": "Responsive portfolio site showcasing projects, skills, and contact. Clean interface."
     },
     "donationSite": {
-      "title": "Donation Website – Amalia Foundation",
-      "description": "Online donation platform supporting the social actions of the Amalia Foundation. Secure payment, clean design, and smooth user experience."
+      "title": "Amalia Foundation — Donation site",
+      "description": "Online donation platform for an NGO: secure multi-currency payment, guided UX, 3-step donation form.",
+      "role": "Design + payment integration",
+      "result": "Secure payment in prod"
     },
     "wordpressLanding": {
-      "title": "WordPress Landing Page – AI",
-      "description": "Presentation page of an AI product developed with WordPress. Optimized for conversion and SEO."
+      "title": "WordPress Landing — AI",
+      "description": "AI product presentation on WordPress, optimized for conversion and SEO."
     },
     "collaborativeAIPlatform": {
-      "title": "Collaborative AI Platform",
-      "description": "Interactive platform where team members respond to AI in turn, facilitating collective thinking. Generates a strategic mapping at the end."
+      "title": "Famla.ai — Collaborative AI platform",
+      "description": "Interactive SaaS where a team responds to the AI in turn, structuring collective reflection in real time.",
+      "role": "Front-end development + architecture",
+      "result": "SaaS deployed in production"
     },
     "dynamicMappingGenerator": {
-      "title": "Dynamic Mapping Generator",
-      "description": "Interactive tool based on D3.js to visualize tasks, decisions, and actors in a collaborative process. Fully editable with drag & drop."
+      "title": "Dynamic mapping generator",
+      "description": "Interactive D3.js-based tool to visualize tasks, decisions and actors in a collaborative process.",
+      "role": "Data-visualization development",
+      "result": "Interactive D3.js visualization"
     }
   },
   "services": {

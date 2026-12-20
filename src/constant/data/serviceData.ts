@@ -1,8 +1,9 @@
 
 import { Code2, Palette, Globe, Cpu } from 'lucide-react';
+import type { TFunction } from 'i18next';
 
 
-const servicesData = (t: any) => {
+const servicesData = (t: TFunction) => {
 
     return [
         {

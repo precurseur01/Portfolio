@@ -1,4 +1,5 @@
 import yndProfil from "../../asset/img/yndProfil.png";
+import newimgynd from "../../asset/img/newimgynd.jpg";
 import dasboadlogin from "../../asset/img/dasboadlogin.png";
 import dashboard from "../../asset/img/dashboard.png";
 import donation from "../../asset/img/donation.png";
@@ -27,6 +28,7 @@ import newlogo from "../../asset/img/newlogo.svg"
 
 const Img = {
     yndProfil,
+    newimgynd,
     dasboadlogin,
     dashboard,
     donation,
