@@ -109,29 +109,34 @@
         }
     },
     "digital": {
-        "title": "Stratégie & Communication Digitale",
+        "eyebrow": "Au-delà du code",
+        "title": "Un produit visible, pas juste bien codé.",
         "description": {
-            "part1": "En tant que ",
-            "developer": "développeur",
-            "part2": ", je crée des produits numériques qui méritent d’être vus. Mon expertise en ",
-            "digitalCom": "communication digitale",
-            "part3": " me permet d’aider les marques à construire une présence en ligne cohérente et performante."
+            "part1": "Un site qui convertit ne suffit plus. Avec mon ",
+            "developer": "agence digitale",
+            "part2": ", je construis votre ",
+            "digitalCom": "présence sociale",
+            "part3": " en parallèle du produit — pour que le lancement ait un public, pas juste un bouton."
         },
         "items": {
             "community": {
-                "title": "Gestion de Communauté",
-                "desc": "Animation, modération et engagement des communautés autour de vos projets et marques."
+                "title": "Gestion de vos réseaux",
+                "desc": "On anime vos comptes, vous restez concentré sur le produit. Posts, engagement, communauté — tout est pris en charge.",
+                "meta": "À partir de 500€/mois"
             },
             "content": {
-                "title": "Stratégie de Contenu",
-                "desc": "Création de contenus authentiques et cohérents pour renforcer votre image digitale."
+                "title": "Pack lancement 360°",
+                "desc": "Site + stratégie sociale + activation. Un lancement pensé comme un seul système, du code au premier post viral.",
+                "meta": "Projet sur devis"
             },
             "visibility": {
-                "title": "Lancement & Visibilité",
-                "desc": "Accompagnement complet du lancement au rayonnement de vos projets numériques."
+                "title": "Audit stratégique offert",
+                "desc": "30 minutes pour diagnostiquer votre visibilité actuelle et repartir avec un plan d'action concret. Zéro engagement.",
+                "meta": "Gratuit · 30 min"
             }
         },
-        "cta": "Voir mon univers Community Manager"
+        "ctaPrimary": "Réserver mon audit gratuit",
+        "ctaSecondary": "Découvrir l'agence"
     },
     "contact": {
         "availability": "Disponibilité",

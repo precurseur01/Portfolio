@@ -109,29 +109,34 @@
     }
   },
   "digital": {
-    "title": "Digital Strategy & Communication",
+    "eyebrow": "Beyond code",
+    "title": "A visible product, not just well-coded.",
     "description": {
-      "part1": "As a ",
-      "developer": "developer",
-      "part2": ", I create digital products that deserve to be seen. My expertise in ",
-      "digitalCom": "digital communication",
-      "part3": " helps brands build a strong and coherent online presence."
+      "part1": "A site that converts isn't enough anymore. With my ",
+      "developer": "digital agency",
+      "part2": ", I build your ",
+      "digitalCom": "social presence",
+      "part3": " alongside the product — so your launch has an audience, not just a button."
     },
     "items": {
       "community": {
-        "title": "Community Management",
-        "desc": "Animation, moderation, and engagement of communities around your projects and brands."
+        "title": "Social media management",
+        "desc": "We run your accounts, you stay focused on the product. Posts, engagement, community — fully handled.",
+        "meta": "From €500/month"
       },
       "content": {
-        "title": "Content Strategy",
-        "desc": "Creating authentic and coherent content to strengthen your digital image."
+        "title": "360° launch pack",
+        "desc": "Site + social strategy + activation. A launch designed as one system, from code to first viral post.",
+        "meta": "Custom quote"
       },
       "visibility": {
-        "title": "Launch & Visibility",
-        "desc": "Comprehensive support from launch to the digital growth of your projects."
+        "title": "Free strategic audit",
+        "desc": "30 minutes to diagnose your current visibility and leave with a clear action plan. Zero commitment.",
+        "meta": "Free · 30 min"
       }
     },
-    "cta": "Discover my Community Manager portfolio"
+    "ctaPrimary": "Book my free audit",
+    "ctaSecondary": "Discover the agency"
   },
   "contact": {
     "availability": "Availability",
